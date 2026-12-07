@@ -1,0 +1,1707 @@
+drug_id,name,source
+DB00006,Bivalirudin,drugbank_id
+DB00014,Goserelin,drugbank_id
+DB00027,Gramicidin D,drugbank_id
+DB00035,Desmopressin,drugbank_id
+DB00080,Daptomycin,drugbank_id
+DB00091,Cyclosporin A,drugbank_id
+DB00104,Octreotide,drugbank_id
+DB00115,Anacobin,drugbank_id
+DB00120,L-Phenylalanine,drugbank_id
+DB00122,Choline,drugbank_id
+DB00126,L-Ascorbic Acid,drugbank_id
+DB00130,L-Glutamine,drugbank_id
+DB00134,L-Methionine,drugbank_id
+DB00136,Calcitriol,drugbank_id
+DB00140,Riboflavin,drugbank_id
+DB00142,L-Glutamic Acid,drugbank_id
+DB00146,25-Hydroxyvitamin D3,drugbank_id
+DB00150,L-Tryptophan,drugbank_id
+DB00152,Thiamine,drugbank_id
+DB00153,Ergocalciferol,drugbank_id
+DB00158,Folic Acid,drugbank_id
+DB00162,Retinol,drugbank_id
+DB00163,alpha-Tocopherol,drugbank_id
+DB00165,Pyridoxine,drugbank_id
+DB00166,Lipoic acid,drugbank_id
+DB00169,Vitamin D3,drugbank_id
+DB00170,Menadione,drugbank_id
+DB00175,Pravastatin,drugbank_id
+DB00176,Fluvoxamine,drugbank_id
+DB00177,Valsartan,drugbank_id
+DB00178,Ramipril,drugbank_id
+DB00179,Masoprocol,drugbank_id
+DB00180,Flunisolide,drugbank_id
+DB00181,Baclofen,drugbank_id
+DB00182,Amphetamine,drugbank_id
+DB00184,Nicotine,drugbank_id
+DB00185,Cevimeline,drugbank_id
+DB00186,Lorazepam,drugbank_id
+DB00187,Esmolol,drugbank_id
+DB00188,Bortezomib,drugbank_id
+DB00189,Ethchlorvynol,drugbank_id
+DB00190,Carbidopa,drugbank_id
+DB00191,Phentermine,drugbank_id
+DB00193,Tramadol,drugbank_id
+DB00195,Betaxolol,drugbank_id
+DB00196,Fluconazole,drugbank_id
+DB00198,Oseltamivir,drugbank_id
+DB00199,Erythromycin,drugbank_id
+DB00201,Caffeine,drugbank_id
+DB00202,Succinylcholine,drugbank_id
+DB00203,Sildenafil,drugbank_id
+DB00204,Dofetilide,drugbank_id
+DB00205,Pyrimethamine,drugbank_id
+DB00206,Reserpine,drugbank_id
+DB00207,Azithromycin,drugbank_id
+DB00208,Ticlopidine,drugbank_id
+DB00209,Trospium,drugbank_id
+DB00210,Adapalene,drugbank_id
+DB00211,Midodrine,drugbank_id
+DB00212,Remikiren,drugbank_id
+DB00213,Pantoprazole,drugbank_id
+DB00214,Torasemide,drugbank_id
+DB00215,Citalopram,drugbank_id
+DB00216,Eletriptan,drugbank_id
+DB00217,Bethanidine,drugbank_id
+DB00218,Moxifloxacin,drugbank_id
+DB00219,Oxyphenonium,drugbank_id
+DB00220,Nelfinavir,drugbank_id
+DB00221,Isoetharine,drugbank_id
+DB00222,"1H-Pyrrole-1-carboxamide, 3-ethyl-2,5-dihydro-4-methyl-N-2-4-(trans-4-methylcyclohexyl)aminocarbonylaminosulfonylphenylethyl-2-oxo-",drugbank_id
+DB00223,Diflorasone,drugbank_id
+DB00224,Indinavir,drugbank_id
+DB00226,Guanadrel,drugbank_id
+DB00227,Lovastatin,drugbank_id
+DB00228,Enflurane,drugbank_id
+DB00229,Cefotiam,drugbank_id
+DB00230,Pregabalin,drugbank_id
+DB00231,Temazepam,drugbank_id
+DB00232,Methyclothiazide,drugbank_id
+DB00233,4-Aminosalicylic Acid,drugbank_id
+DB00234,Reboxetine,drugbank_id
+DB00235,Milrinone,drugbank_id
+DB00236,Pipobroman,drugbank_id
+DB00237,Butabarbital,drugbank_id
+DB00238,Nevirapine,drugbank_id
+DB00239,Oxiconazole,drugbank_id
+DB00240,Alclometasone,drugbank_id
+DB00241,Butalbital,drugbank_id
+DB00242,Cladribine,drugbank_id
+DB00243,Ranolazine,drugbank_id
+DB00244,5-Aminosalicylic Acid,drugbank_id
+DB00245,"med.21724, Compound Benztropine",drugbank_id
+DB00246,Ziprasidone,drugbank_id
+DB00247,"(4R,7R)-N-(1-hydroxybutan-2-yl)-6,11-dimethyl-6,11-diazatetracyclo[7.6.1.0^{2,7}.0^{12,16}]hexadeca-1(15),2,9,12(16),13-pentaene-4-carboxamide",drugbank_id
+DB00248,Cabergoline,drugbank_id
+DB00250,Dapsone,drugbank_id
+DB00251,Terconazole,drugbank_id
+DB00252,Phenytoin,drugbank_id
+DB00253,Medrysone,drugbank_id
+DB00254,"4-(Dimethylamino)-1,5,10,11,12a-pentahydroxy-6-methyl-3,12-dioxo-3,4,4a,5,5a,6,12,12a-octahydrotetracene-2-carboximidic acid",drugbank_id
+DB00255,Diethylstilbestrol,drugbank_id
+DB00256,Lymecycline,drugbank_id
+DB00257,Clotrimazole,drugbank_id
+DB00258,Calcium Acetate,drugbank_id
+DB00259,Sulfanilamide,drugbank_id
+DB00260,Cycloserine,drugbank_id
+DB00261,Anagrelide,drugbank_id
+DB00262,Carmustine,drugbank_id
+DB00263,Sulfisoxazole,drugbank_id
+DB00264,Metoprolol,drugbank_id
+DB00266,Dicoumarol,drugbank_id
+DB00267,Cefmenoxime,drugbank_id
+DB00268,Ropinirole,drugbank_id
+DB00270,Isradipine,drugbank_id
+DB00271,Diatrizoate,drugbank_id
+DB00273,Topiramate,drugbank_id
+DB00274,Cefmetazole,drugbank_id
+DB00275,Olmesartan,drugbank_id
+DB00276,Amsacrine,drugbank_id
+DB00277,Theophylline,drugbank_id
+DB00278,Argatroban,drugbank_id
+DB00279,Liothyronine,drugbank_id
+DB00280,Disopyramide,drugbank_id
+DB00281,Lidocaine,drugbank_id
+DB00282,Pamidronic Acid,drugbank_id
+DB00283,Clemastine,drugbank_id
+DB00284,Acarbose,drugbank_id
+DB00285,Venlafaxine,drugbank_id
+DB00287,Travoprost,drugbank_id
+DB00288,Amcinonide,drugbank_id
+DB00289,Atomoxetine,drugbank_id
+DB00290,Bleomycin,drugbank_id
+DB00291,Chlorambucil,drugbank_id
+DB00292,Etomidate,drugbank_id
+DB00293,Raltitrexed,drugbank_id
+DB00294,Etonogestrel,drugbank_id
+DB00295,Morphine,drugbank_id
+DB00296,Ropivacaine,drugbank_id
+DB00297,Bupivacaine (USAN:INN:BAN),drugbank_id
+DB00298,Dapiprazole,drugbank_id
+DB00300,Tenofovir Disoproxil,drugbank_id
+DB00301,Flucloxacillin,drugbank_id
+DB00302,4-(Aminomethyl)cyclohexanecarboxylic acid,drugbank_id
+DB00303,Ertapenem,drugbank_id
+DB00304,Desogestrel,drugbank_id
+DB00305,Mitomycin C,drugbank_id
+DB00307,Bexarotene,drugbank_id
+DB00308,Ibutilide,drugbank_id
+DB00309,"methyl (13S,15R,17S)-13-[(1R,9R,10S,11R,12R,19R)-10-carbamoyl-12-ethyl-10,11-dihydroxy-5-methoxy-8-methyl-8,16-diazapentacyclo[10.6.1.01,9.02,7.016,19]nonadeca-2,4,6,13-tetraen-4-yl]-17-ethyl-17-hydroxy-1,11-diazatetracyclo[13.3.1.04,12.05,10]nonadeca-4(12),5,7,9-tetraene-13-carboxylate",drugbank_id
+DB00310,Chlorthalidone,drugbank_id
+DB00312,Pentobarbital,drugbank_id
+DB00313,Valproic Acid,drugbank_id
+DB00314,Capreomycin Sulfate Standard,drugbank_id
+DB00315,Zolmitriptan,drugbank_id
+DB00316,Acetaminophen,drugbank_id
+DB00317,Gefitinib,drugbank_id
+DB00318,Codeine,drugbank_id
+DB00319,Piperacillin,drugbank_id
+DB00320,Dihydroergotamine,drugbank_id
+DB00321,Amitriptyline,drugbank_id
+DB00322,Floxuridine,drugbank_id
+DB00323,Tolcapone,drugbank_id
+DB00324,Fluorometholone,drugbank_id
+DB00325,Nitroferricyanide,drugbank_id
+DB00326,Calcium glucoheptonate,drugbank_id
+DB00327,Hydromorphone,drugbank_id
+DB00328,Indomethacin,drugbank_id
+DB00330,Ethambutol,drugbank_id
+DB00331,Metformin,drugbank_id
+DB00332,Ipratropium,drugbank_id
+DB00333,Methadone,drugbank_id
+DB00334,Olanzapine,drugbank_id
+DB00335,Atenolol,drugbank_id
+DB00336,Nitrofurazone,drugbank_id
+DB00337,Pimecrolimus,drugbank_id
+DB00338,Omeprazole,drugbank_id
+DB00339,Pyrazinamide,drugbank_id
+DB00340,Metixene,drugbank_id
+DB00341,Cetirizine,drugbank_id
+DB00343,Diltiazem,drugbank_id
+DB00344,Protriptyline,drugbank_id
+DB00345,p-Aminohippuric acid,drugbank_id
+DB00346,Alfuzosin,drugbank_id
+DB00347,Trimethadione,drugbank_id
+DB00349,Clobazam,drugbank_id
+DB00350,Minoxidil,drugbank_id
+DB00351,Megestrol Acetate,drugbank_id
+DB00352,Thioguanine,drugbank_id
+DB00353,Methylergometrine,drugbank_id
+DB00354,Buclizine,drugbank_id
+DB00355,Urobactam,drugbank_id
+DB00356,Chlorzoxazone,drugbank_id
+DB00357,Aminoglutethimide,drugbank_id
+DB00358,Mefloquine,drugbank_id
+DB00359,Sulfadiazine,drugbank_id
+DB00360,Sapropterin,drugbank_id
+DB00361,Vinorelbine,drugbank_id
+DB00362,Anidulafungin,drugbank_id
+DB00363,Clozapine,drugbank_id
+DB00364,Sucralfate (USAN:USP:INN:BAN:JAN),drugbank_id
+DB00366,Doxylamine,drugbank_id
+DB00367,Levonorgestrel,drugbank_id
+DB00368,Norepinephrine,drugbank_id
+DB00369,Cidofovir,drugbank_id
+DB00370,Mirtazapine,drugbank_id
+DB00371,Meprobamate,drugbank_id
+DB00373,Timolol,drugbank_id
+DB00374,Treprostinil,drugbank_id
+DB00376,Trihexyphenidyl,drugbank_id
+DB00377,Palonosetron,drugbank_id
+DB00378,Dydrogesterone,drugbank_id
+DB00379,Mexiletine,drugbank_id
+DB00380,Dexrazoxane,drugbank_id
+DB00381,Amlodipine,drugbank_id
+DB00384,Triamterene,drugbank_id
+DB00385,Valrubicin,drugbank_id
+DB00387,Procyclidine,drugbank_id
+DB00388,Phenylephrine,drugbank_id
+DB00389,Carbimazole,drugbank_id
+DB00390,Digoxin,drugbank_id
+DB00391,Sulpiride,drugbank_id
+DB00392,(+-)-Ethopropazine,drugbank_id
+DB00393,Nimodipine,drugbank_id
+DB00394,Beclomethasone Dipropionate,drugbank_id
+DB00395,Carisoprodol,drugbank_id
+DB00396,Progesterone,drugbank_id
+DB00397,Phenylpropanolamine,drugbank_id
+DB00398,Sorafenib,drugbank_id
+DB00399,Zoledronic Acid,drugbank_id
+DB00400,Griseofulvin,drugbank_id
+DB00401,Nisoldipine,drugbank_id
+DB00402,Eszopiclone,drugbank_id
+DB00404,Alprazolam,drugbank_id
+DB00405,Dexbrompheniramine,drugbank_id
+DB00408,Loxapine,drugbank_id
+DB00409,Remoxipride,drugbank_id
+DB00410,Mupirocin,drugbank_id
+DB00411,Carbamylcholine,drugbank_id
+DB00412,Rosiglitazone,drugbank_id
+DB00413,Pramipexole,drugbank_id
+DB00415,Ampicillin,drugbank_id
+DB00417,Penicillin V,drugbank_id
+DB00418,Secobarbital,drugbank_id
+DB00419,Miglustat,drugbank_id
+DB00420,Promazine,drugbank_id
+DB00421,Spironolactone,drugbank_id
+DB00422,Methylphenidate,drugbank_id
+DB00423,Methocarbamol,drugbank_id
+DB00424,"Benzeneacetic acid, alpha-(hydroxymethyl)-, (3-endo)-8-methyl-8-azabicyclo(3.2.1)oct-3-yl ester, (alphaS)-",drugbank_id
+DB00425,Zolpidem,drugbank_id
+DB00426,Famciclovir,drugbank_id
+DB00427,Triprolidine,drugbank_id
+DB00428,Streptozocin,drugbank_id
+DB00429,"(5Z,9alpha,11beta,13E,15S)-9,11,15-trihydroxy-15-methylprosta-5,13-dien-1-oic acid-2-amino-2-(hydroxymethyl)propane-1,3-diol (1:1)",drugbank_id
+DB00430,Cefpiramide,drugbank_id
+DB00432,Trifluridine,drugbank_id
+DB00433,Prochlorperazine,drugbank_id
+DB00434,Cyproheptadine,drugbank_id
+DB00435,Nitric Oxide,drugbank_id
+DB00436,Bendroflumethiazide,drugbank_id
+DB00437,Allopurinol,drugbank_id
+DB00438,Ceftazidime,drugbank_id
+DB00440,Trimethoprim,drugbank_id
+DB00441,Gemcitabine,drugbank_id
+DB00442,Entecavir,drugbank_id
+DB00443,Betamethasone,drugbank_id
+DB00444,Teniposide,drugbank_id
+DB00445,Epirubicin,drugbank_id
+DB00446,Chloramphenicol,drugbank_id
+DB00448,Lansoprazole,drugbank_id
+DB00449,Dipivefrin,drugbank_id
+DB00450,Droperidol,drugbank_id
+DB00451,Thyroxine,drugbank_id
+DB00452,Neomycin,drugbank_id
+DB00453,Clomocycline,drugbank_id
+DB00454,Meperidine,drugbank_id
+DB00455,Loratadine,drugbank_id
+DB00456,Cephalothin,drugbank_id
+DB00457,Prazosin,drugbank_id
+DB00458,Imipramine,drugbank_id
+DB00459,Acitretin,drugbank_id
+DB00460,CL-315555,drugbank_id
+DB00461,Nabumetone,drugbank_id
+DB00462,Methylscopolamine,drugbank_id
+DB00465,Ketorolac,drugbank_id
+DB00467,Enoxacin,drugbank_id
+DB00468,Quinine,drugbank_id
+DB00469,Tenoxicam,drugbank_id
+DB00470,Tetrahydrocannabinol,drugbank_id
+DB00471,Montelukast,drugbank_id
+DB00472,Fluoxetine,drugbank_id
+DB00474,Methohexital,drugbank_id
+DB00475,"7-Chloro-2-(methylimino)-5-phenyl-2,3-dihydro-4H-1,4-benzodiazepin-4-ol",drugbank_id
+DB00476,Duloxetine,drugbank_id
+DB00477,Chlorpromazine,drugbank_id
+DB00479,Amikacin,drugbank_id
+DB00480,Lenalidomide,drugbank_id
+DB00481,Raloxifene,drugbank_id
+DB00482,Celecoxib,drugbank_id
+DB00483,Gallamine Triethiodide,drugbank_id
+DB00484,Brimonidine,drugbank_id
+DB00485,Dicloxacillin,smiles
+DB00486,Nabilone,drugbank_id
+DB00487,Pefloxacin,drugbank_id
+DB00488,Altretamine,drugbank_id
+DB00489,Sotalol,drugbank_id
+DB00490,Buspirone,drugbank_id
+DB00491,Miglitol,drugbank_id
+DB00492,Fosinopril,drugbank_id
+DB00493,Cefotaxime,drugbank_id
+DB00494,Entacapone,drugbank_id
+DB00495,Zidovudine,drugbank_id
+DB00496,Darifenacin,drugbank_id
+DB00497,Oxycodone,drugbank_id
+DB00498,Phenindione,drugbank_id
+DB00499,Flutamide,drugbank_id
+DB00500,Tolmetin,drugbank_id
+DB00501,Cimetidine,drugbank_id
+DB00502,Haloperidol,drugbank_id
+DB00503,Ritonavir,drugbank_id
+DB00504,Levallorphan,drugbank_id
+DB00508,Triflupromazine,drugbank_id
+DB00511,Acetyldigitoxin,drugbank_id
+DB00512,Vancomycin,drugbank_id
+DB00513,6-Aminohexanoic Acid,drugbank_id
+DB00514,Dextromethorphan,drugbank_id
+DB00515,trans-Diamminedichloroplatinum,drugbank_id
+DB00517,8-Methyl-3-(2-propylpentanoyloxy)tropinium bromide,drugbank_id
+DB00518,Albendazole,drugbank_id
+DB00519,Trandolapril,drugbank_id
+DB00520,Capsofungin,drugbank_id
+DB00521,Carteolol,drugbank_id
+DB00523,9-Cis-Retinoic Acid,drugbank_id
+DB00524,Metolazone,drugbank_id
+DB00525,Tolnaftate,drugbank_id
+DB00526,Oxaliplatin Working Standard (Secondary Reference Standard),drugbank_id
+DB00527,Dibucaine,drugbank_id
+DB00528,Lercanidipine,drugbank_id
+DB00529,Foscarnet,drugbank_id
+DB00530,Erlotinib,drugbank_id
+DB00531,Cyclophosphamide,drugbank_id
+DB00535,Cefdinir,drugbank_id
+DB00537,Ciprofloxacin,drugbank_id
+DB00539,Toremifene,drugbank_id
+DB00540,Nortriptyline,drugbank_id
+DB00541,(+)-Vincristine,drugbank_id
+DB00542,Benazepril,drugbank_id
+DB00543,Amoxapine,drugbank_id
+DB00544,5-Fluorouracil,drugbank_id
+DB00545,Pyridostigmine,drugbank_id
+DB00546,Adinazolam,drugbank_id
+DB00547,Desoximetasone,drugbank_id
+DB00548,Azelaic Acid,drugbank_id
+DB00549,Zafirlukast,drugbank_id
+DB00550,Propylthiouracil,drugbank_id
+DB00551,Acetohydroxamic Acid,drugbank_id
+DB00552,Pentostatin,drugbank_id
+DB00553,8-Methoxypsoralen,drugbank_id
+DB00554,Piroxicam,drugbank_id
+DB00555,Lamotrigine,drugbank_id
+DB00556,Perfluoropropane,drugbank_id
+DB00557,Hydroxyzine,drugbank_id
+DB00559,Bosentan,drugbank_id
+DB00560,Tigecycline,drugbank_id
+DB00561,Doxapram,drugbank_id
+DB00562,Benzthiazide,drugbank_id
+DB00563,Methotrexate,drugbank_id
+DB00564,Carbamazepine,drugbank_id
+DB00565,Cisatracurium,drugbank_id
+DB00567,Cephalexin,drugbank_id
+DB00568,1-(Diphenylmethyl)-4-(3-phenylprop-2-enyl)piperazine,drugbank_id
+DB00569,Heparin Pentasaccharide,drugbank_id
+DB00570,Vinblastine,drugbank_id
+DB00571,Propranolol,drugbank_id
+DB00572,Npc209773,drugbank_id
+DB00573,Fenoprofen,drugbank_id
+DB00575,Clonidine,drugbank_id
+DB00576,Sulfamethizole,drugbank_id
+DB00577,Valacyclovir,drugbank_id
+DB00578,Carbenicillin,drugbank_id
+DB00581,Lactulose,drugbank_id
+DB00582,Voriconazole,drugbank_id
+DB00583,(-)-Carnitine,drugbank_id
+DB00584,Enalapril,drugbank_id
+DB00585,Nizax,drugbank_id
+DB00586,Diclofenac,drugbank_id
+DB00588,Fluticasone Propionate,drugbank_id
+DB00589,Lisuride,drugbank_id
+DB00590,Doxazosin,drugbank_id
+DB00591,Fluocinolone Acetonide,drugbank_id
+DB00592,Piperazine,drugbank_id
+DB00593,Ethosuximide,drugbank_id
+DB00594,Amiloride,drugbank_id
+DB00595,Terramycin,drugbank_id
+DB00596,Halobetasol,drugbank_id
+DB00598,Labetalol,drugbank_id
+DB00599,Thiopental,drugbank_id
+DB00601,Linezolid,drugbank_id
+DB00602,"(1R,4S,5'S,6R,6'R,8R,10E,12S,13S,14E,16E,20R,21R,24S)-6'-[(2R)-butan-2-yl]-21,24-dihydroxy-12-[(2R,4S,5S,6S)-5-[(2S,4S,5S,6S)-5-hydroxy-4-methoxy-6-methyloxan-2-yl]oxy-4-methoxy-6-methyloxan-2-yl]oxy-5',11,13,22-tetramethylspiro[3,7,19-trioxatetracyclo[15.6.1.14,8.020,24]pentacosa-10,14,16,22-tetraene-6,2'-oxane]-2-one;(1R,4S,5'S,6R,6'R,8R,10E,12S,13S,14E,16E,20R,21R,24S)-21,24-dihydroxy-12-[(2R,4S,5S,6S)-5-[(2S,4S,5S,6S)-5-hydroxy-4-methoxy-6-methyloxan-2-yl]oxy-4-methoxy-6-methyloxan-2-yl]oxy-5',11,13,22-tetramethyl-6'-propan-2-ylspiro[3,7,19-trioxatetracyclo[15.6.1.14,8.020,24]pentacosa-10,14,16,22-tetraene-6,2'-oxane]-2-one",drugbank_id
+DB00603,Medroxyprogesterone Acetate,drugbank_id
+DB00604,Cisapride,drugbank_id
+DB00605,Sulindac,drugbank_id
+DB00606,Cyclothiazide,drugbank_id
+DB00607,Nafcillin,drugbank_id
+DB00608,Chloroquine,drugbank_id
+DB00609,Ethionamide,drugbank_id
+DB00610,Metaraminol,drugbank_id
+DB00611,Schembl28094979,drugbank_id
+DB00612,Bisoprolol,drugbank_id
+DB00613,Amodiaquine,drugbank_id
+DB00614,Furazolidone,drugbank_id
+DB00615,Mycobutin,drugbank_id
+DB00617,Paramethadione,drugbank_id
+DB00618,Demeclocycline,drugbank_id
+DB00619,Imatinib,drugbank_id
+DB00620,Triamcinolone,drugbank_id
+DB00621,Oxandrolone,drugbank_id
+DB00622,Nicardipine,drugbank_id
+DB00623,Fluphenazine,drugbank_id
+DB00624,Testosterone,drugbank_id
+DB00625,Efavirenz,drugbank_id
+DB00626,Bacitracin,drugbank_id
+DB00627,Nicotinic Acid,drugbank_id
+DB00628,Clorazepate,drugbank_id
+DB00629,"2-[(2,6-Dichlorophenyl)methylideneamino]guanidine",drugbank_id
+DB00630,Alendronic Acid,drugbank_id
+DB00631,Clofarabine,drugbank_id
+DB00633,Dexmedetomidine,drugbank_id
+DB00634,Sulfacetamide,drugbank_id
+DB00635,Prednisone,drugbank_id
+DB00636,Clofibrate,drugbank_id
+DB00637,Astemizole,drugbank_id
+DB00639,Butoconazole,drugbank_id
+DB00640,Adenosine,drugbank_id
+DB00641,Simvastatin,drugbank_id
+DB00642,Pemetrexed,drugbank_id
+DB00643,Mebendazole,drugbank_id
+DB00645,Dyclonine,drugbank_id
+DB00646,Nystatin [USP:INN:BAN:JAN],drugbank_id
+DB00647,Propoxyphene,drugbank_id
+DB00648,Mitotane,drugbank_id
+DB00649,Stavudine,drugbank_id
+DB00650,Leucovorin,drugbank_id
+DB00651,Diprophylline,drugbank_id
+DB00652,Pentazocine,drugbank_id
+DB00653,Sulfuric acid magnesium salt (1:1),drugbank_id
+DB00654,Latanoprost,drugbank_id
+DB00655,Estrone,drugbank_id
+DB00656,Trazodone,drugbank_id
+DB00657,Mecamylamine,drugbank_id
+DB00658,2-(Chloromethyl)oxirane; prop-2-en-1-amine,drugbank_id
+DB00660,Metaxalone,drugbank_id
+DB00661,Verapamil,drugbank_id
+DB00662,Trimethobenzamide,drugbank_id
+DB00663,Flumethasone,drugbank_id
+DB00664,Sulfalene,drugbank_id
+DB00665,Nilutamide,drugbank_id
+DB00666,Nafarelin,drugbank_id
+DB00668,Epinephrine,drugbank_id
+DB00669,Sumatriptan,drugbank_id
+DB00670,Pirenzepine,drugbank_id
+DB00671,Cefixime,drugbank_id
+DB00672,Chlorpropamide,drugbank_id
+DB00673,Aprepitant,drugbank_id
+DB00674,(-)-Galantamine,drugbank_id
+DB00675,Tamoxifen,drugbank_id
+DB00677,Diisopropyl Fluorophosphate,drugbank_id
+DB00678,Losartan,drugbank_id
+DB00679,Thioridazine,drugbank_id
+DB00680,Moricizine,drugbank_id
+DB00681,Amphotericin B,drugbank_id
+DB00682,Warfarin,drugbank_id
+DB00683,Midazolam,drugbank_id
+DB00684,Tobramycin,drugbank_id
+DB00685,"1,8-Naphthyridine-3-carboxylic acid, 7-(1alpha,5alpha,6alpha)-6-amino-3-azabicyclo3.1.0hex-3-yl-1-(2,4-difluorophenyl)-6-fluoro-1,4-dihydro-4-oxo-",drugbank_id
+DB00686,Xylan Sulfate,drugbank_id
+DB00687,Fludrocortisone,drugbank_id
+DB00688,Mycophenolate Mofetil,drugbank_id
+DB00689,Cephaloglycin,drugbank_id
+DB00690,Flurazepam,drugbank_id
+DB00691,Moexipril,drugbank_id
+DB00692,Phentolamine,drugbank_id
+DB00694,Daunorubicin,drugbank_id
+DB00695,Furosemide,drugbank_id
+DB00696,Ergotamine,drugbank_id
+DB00697,Tizanidine,drugbank_id
+DB00698,Nitrofurantoin,drugbank_id
+DB00699,Nicergoline,drugbank_id
+DB00700,Eplerenone,drugbank_id
+DB00701,Amprenavir,drugbank_id
+DB00703,Methazolamide,drugbank_id
+DB00704,Naltrexone,drugbank_id
+DB00705,Delavirdine,drugbank_id
+DB00706,Tamsulosin,drugbank_id
+DB00708,Sufentanil,drugbank_id
+DB00709,Lamivudine,drugbank_id
+DB00710,Ibandronate,drugbank_id
+DB00711,Diethylcarbamazine,drugbank_id
+DB00712,Flurbiprofen,drugbank_id
+DB00713,Oxacillin,drugbank_id
+DB00714,Apomorphine,drugbank_id
+DB00715,Paroxetine,drugbank_id
+DB00717,Norethindrone,drugbank_id
+DB00718,Adefovir Dipivoxil,drugbank_id
+DB00719,Azatadine,drugbank_id
+DB00720,Clodronate,drugbank_id
+DB00721,Procaine,drugbank_id
+DB00722,Lisinopril,drugbank_id
+DB00723,Methoxamine,drugbank_id
+DB00724,Imiquimod,drugbank_id
+DB00726,Trimipramine,drugbank_id
+DB00727,Nitroglycerin,drugbank_id
+DB00728,Rocuronium,drugbank_id
+DB00730,Thiabendazole,drugbank_id
+DB00731,Nateglinide,drugbank_id
+DB00732,Atracurium Besylate,drugbank_id
+DB00734,Risperidone,drugbank_id
+DB00735,N-methyl-N-(1-naphthalenylmethyl)-3-phenyl-2-propen-1-amine,drugbank_id
+DB00736,Esomeprazole,drugbank_id
+DB00737,Meclizine,drugbank_id
+DB00738,Pentamidine,drugbank_id
+DB00740,Riluzole,drugbank_id
+DB00741,Cortisol,drugbank_id
+DB00742,Mannitol,drugbank_id
+DB00743,2-[2-[Bis(carboxylatomethyl)amino]ethyl-[2-[carboxymethyl-(1-carboxy-2-phenylmethoxyethyl)amino]ethyl]amino]acetate;gadolinium(3+),drugbank_id
+DB00744,Zileuton,drugbank_id
+DB00745,Modafinil,drugbank_id
+DB00746,Deferoxamine,drugbank_id
+DB00747,Boro-Scopol,drugbank_id
+DB00748,Carbinoxamine,drugbank_id
+DB00749,Etodolac,drugbank_id
+DB00750,Prilocaine,drugbank_id
+DB00751,Epinastine,drugbank_id
+DB00752,Tranylcypromine,drugbank_id
+DB00753,Isoflurane,drugbank_id
+DB00754,Ethotoin,drugbank_id
+DB00755,Retinoic Acid,drugbank_id
+DB00757,Dolasetron,drugbank_id
+DB00758,Clopidogrel,drugbank_id
+DB00759,Tetracycline,drugbank_id
+DB00760,Meropenem,drugbank_id
+DB00761,Potassium Chloride,drugbank_id
+DB00762,Irinotecan,drugbank_id
+DB00763,Methimazole,drugbank_id
+DB00764,Mometasone,drugbank_id
+DB00765,Metyrosine,drugbank_id
+DB00766,Clavulanic Acid,drugbank_id
+DB00768,Olopatadine,drugbank_id
+DB00769,Hydrocortamate,drugbank_id
+DB00770,Alprostadil,drugbank_id
+DB00771,Clidinium,drugbank_id
+DB00772,Malathion,drugbank_id
+DB00773,Etoposide,drugbank_id
+DB00774,Hydroflumethiazide,drugbank_id
+DB00775,Tirofiban,drugbank_id
+DB00776,Oxcarbazepine,drugbank_id
+DB00778,Roxithromycin,drugbank_id
+DB00779,Nalidixic Acid,drugbank_id
+DB00780,Phenelzine,drugbank_id
+DB00781,Polymyxin B,drugbank_id
+DB00782,Propantheline,drugbank_id
+DB00783,Estradiol,drugbank_id
+DB00784,Mefenamic Acid,drugbank_id
+DB00787,Acyclovir,drugbank_id
+DB00788,Naproxen,drugbank_id
+DB00790,Perindopril,drugbank_id
+DB00791,Uracil Mustard,drugbank_id
+DB00792,Tripelennamine,drugbank_id
+DB00793,Haloprogin,drugbank_id
+DB00794,Primidone,drugbank_id
+DB00795,Sulfasalazine,drugbank_id
+DB00796,Candesartan Cilexetil,drugbank_id
+DB00797,Tolazoline,drugbank_id
+DB00798,Gentamicin,drugbank_id
+DB00799,Tazarotene,drugbank_id
+DB00800,Fenoldopam,drugbank_id
+DB00801,Halazepam,drugbank_id
+DB00802,Alfentanil,drugbank_id
+DB00803,Colistine,drugbank_id
+DB00804,Dicyclomine,drugbank_id
+DB00805,Minaprine,drugbank_id
+DB00806,Pentoxifylline,drugbank_id
+DB00807,Proparacaine,drugbank_id
+DB00808,Indapamide,drugbank_id
+DB00809,Tropicamide,drugbank_id
+DB00810,Biperiden,drugbank_id
+DB00811,Ribavirin,drugbank_id
+DB00812,Phenylbutazone,drugbank_id
+DB00813,Fentanyl,drugbank_id
+DB00814,Meloxicam,drugbank_id
+DB00816,Metaproterenol,drugbank_id
+DB00817,Rosoxacin,drugbank_id
+DB00818,Propofol,drugbank_id
+DB00819,Acetazolamide,drugbank_id
+DB00820,Tadalafil,drugbank_id
+DB00821,Carprofen,drugbank_id
+DB00822,Disulfiram,drugbank_id
+DB00823,Ethynodiol Diacetate,drugbank_id
+DB00826,Natamycin,drugbank_id
+DB00827,Cinoxacin,drugbank_id
+DB00828,Fosfomycin,drugbank_id
+DB00829,Diazepam,drugbank_id
+DB00830,Phenmetrazine,drugbank_id
+DB00831,Trifluoperazine,drugbank_id
+DB00832,Phensuximide,drugbank_id
+DB00833,Cefaclor,drugbank_id
+DB00834,Mifepristone,drugbank_id
+DB00835,Brompheniramine,drugbank_id
+DB00836,Loperamide,drugbank_id
+DB00837,Progabide,drugbank_id
+DB00838,Clocortolone,drugbank_id
+DB00839,Tolazamide,drugbank_id
+DB00841,Dobutamine,drugbank_id
+DB00842,Oxazepam,drugbank_id
+DB00843,Donepezil,drugbank_id
+DB00844,Nalbuphine,drugbank_id
+DB00845,Clofazimine,drugbank_id
+DB00846,Flurandrenolide,drugbank_id
+DB00847,Cysteamine,drugbank_id
+DB00849,Mephobarbital,drugbank_id
+DB00850,Perphenazine,drugbank_id
+DB00851,Dacarbazine,drugbank_id
+DB00852,Pseudoephedrine,drugbank_id
+DB00853,Temozolomide,drugbank_id
+DB00854,Levorphanol,drugbank_id
+DB00855,5-Aminolevulinic Acid,drugbank_id
+DB00856,Chlorphenesin,drugbank_id
+DB00857,Terbinafine,drugbank_id
+DB00859,Penicillamine,drugbank_id
+DB00860,Prednisolone,drugbank_id
+DB00861,Diflunisal,drugbank_id
+DB00862,Vardenafil,drugbank_id
+DB00863,Ranisen,drugbank_id
+DB00864,Tacrolimus,drugbank_id
+DB00865,Benzphetamine,drugbank_id
+DB00866,Alprenolol,drugbank_id
+DB00867,Ritodrine,drugbank_id
+DB00869,Dorzolamide,drugbank_id
+DB00870,Suprofen,drugbank_id
+DB00871,Terbutaline,drugbank_id
+DB00872,Conivaptan,drugbank_id
+DB00873,Loteprednol,drugbank_id
+DB00875,Flupentixol,drugbank_id
+DB00876,Eprosartan,drugbank_id
+DB00877,Sirolimus,drugbank_id
+DB00879,Emtricitabine,drugbank_id
+DB00880,Chlorothiazide,drugbank_id
+DB00881,Quinapril,drugbank_id
+DB00882,Clomiphene,drugbank_id
+DB00883,Isosorbide Dinitrate,drugbank_id
+DB00884,Risedronate,drugbank_id
+DB00885,Pemirolast,drugbank_id
+DB00887,Bumetanide,drugbank_id
+DB00888,Mechlorethamine,drugbank_id
+DB00889,Granisetron (JAN/USAN/INN),drugbank_id
+DB00890,Dienestrol,drugbank_id
+DB00891,Sulfapyridine,drugbank_id
+DB00892,Oxybuprocaine,drugbank_id
+DB00894,Testolactone,drugbank_id
+DB00896,Rimexolone,drugbank_id
+DB00897,Triazolam,drugbank_id
+DB00898,Ethanol,drugbank_id
+DB00899,Remifentanil,drugbank_id
+DB00900,Didanosine,drugbank_id
+DB00903,Ethacrynic Acid,drugbank_id
+DB00904,Ondansetron,drugbank_id
+DB00905,Bimatoprost,drugbank_id
+DB00906,Tiagabine,drugbank_id
+DB00907,Cocaine,drugbank_id
+DB00908,Quinidine,drugbank_id
+DB00909,Zonisamide,drugbank_id
+DB00910,Paricalcitol,drugbank_id
+DB00911,Tinidazole,drugbank_id
+DB00912,Repaglinide,drugbank_id
+DB00914,Phenformin,drugbank_id
+DB00915,Amantadine,drugbank_id
+DB00916,Metronidazole,drugbank_id
+DB00917,Prostaglandin E2,drugbank_id
+DB00918,Almotriptan,drugbank_id
+DB00919,Spectinomycin,drugbank_id
+DB00920,Ketotifen,drugbank_id
+DB00921,Buprenorphine,drugbank_id
+DB00922,Levosimendan,drugbank_id
+DB00923,Ceforanide,drugbank_id
+DB00924,Cyclobenzaprine,drugbank_id
+DB00925,Phenoxybenzamine,drugbank_id
+DB00927,Gastro,drugbank_id
+DB00928,Azacytidine,drugbank_id
+DB00929,Misoprostol,drugbank_id
+DB00931,Methacycline,drugbank_id
+DB00932,Tipranavir,drugbank_id
+DB00933,Mesoridazine,drugbank_id
+DB00934,Maprotiline,drugbank_id
+DB00935,Oxymetazoline,drugbank_id
+DB00936,Salicylic Acid,drugbank_id
+DB00937,Diethylpropion,drugbank_id
+DB00938,Salmeterol,drugbank_id
+DB00939,Meclofenamic Acid,drugbank_id
+DB00940,Methantheline,drugbank_id
+DB00943,Dideoxycytidine,drugbank_id
+DB00944,"Benzenaminium, 3,3'-(1,10-decanediylbis((methylimino)carbonyloxy))bis(N,N,N-trimethyl-",drugbank_id
+DB00945,Aspirin,drugbank_id
+DB00946,Phenprocoumon,drugbank_id
+DB00947,Fulvestrant,drugbank_id
+DB00948,Mezlocillin,drugbank_id
+DB00949,Felbamate,drugbank_id
+DB00950,Fexofenadine,drugbank_id
+DB00951,Isoniazid,drugbank_id
+DB00952,Naratriptan,drugbank_id
+DB00953,Rizatriptan,drugbank_id
+DB00954,Dirithromycin,drugbank_id
+DB00955,Netilmicin,drugbank_id
+DB00956,Hydrocodone,drugbank_id
+DB00957,Norgestimate,drugbank_id
+DB00958,"Caronplatin, 4",drugbank_id
+DB00959,Methylprednisolone,drugbank_id
+DB00960,Pindolol,drugbank_id
+DB00961,Mepivacaine,drugbank_id
+DB00962,Zaleplon,drugbank_id
+DB00963,Bromfenac,drugbank_id
+DB00964,Apraclonidine,drugbank_id
+DB00966,Telmisartan,drugbank_id
+DB00967,Desloratadine,drugbank_id
+DB00968,Methyldopa,drugbank_id
+DB00969,Alosetron,drugbank_id
+DB00970,Dactinomycin,drugbank_id
+DB00972,Azelastine,drugbank_id
+DB00973,Ezetimibe,drugbank_id
+DB00974,Ethylenediaminetetraacetic Acid,drugbank_id
+DB00975,Dipyridamole,drugbank_id
+DB00976,Telithromycin,drugbank_id
+DB00977,Ethinylestradiol,drugbank_id
+DB00978,Lomefloxacin,drugbank_id
+DB00979,Cyclopentolate,drugbank_id
+DB00980,Ramelteon,drugbank_id
+DB00981,Physostigmine,drugbank_id
+DB00982,Isotretinoin,drugbank_id
+DB00983,Formoterol,drugbank_id
+DB00985,Dimenhydrinate,drugbank_id
+DB00986,Glycopyrronium,drugbank_id
+DB00987,Cytarabine,drugbank_id
+DB00988,Dopamine,drugbank_id
+DB00989,Rivastigmine,drugbank_id
+DB00990,Exemestane,drugbank_id
+DB00991,Oxaprozin,drugbank_id
+DB00992,Methyl Aminolevulinate,drugbank_id
+DB00993,Azathioprine,drugbank_id
+DB00996,Gabapentin,drugbank_id
+DB00997,Doxorubicin,drugbank_id
+DB00998,Frovatriptan,drugbank_id
+DB00999,Hydrochlorothiazide,drugbank_id
+DB01000,Cyclacillin,drugbank_id
+DB01001,Salbutamol,drugbank_id
+DB01002,Levobupivacaine,drugbank_id
+DB01004,Ganciclovir,drugbank_id
+DB01005,Hydroxyurea,drugbank_id
+DB01006,Letrozole,drugbank_id
+DB01007,Tioconazole,drugbank_id
+DB01008,Busulfan,drugbank_id
+DB01009,Ketoprofen,drugbank_id
+DB01010,Edrophonium,drugbank_id
+DB01011,Metyrapone,drugbank_id
+DB01012,Cinacalcet,drugbank_id
+DB01013,Clobetasol Propionate,drugbank_id
+DB01014,5-((4-((2-Carboxyethyl)carbamoyl)phenyl)diazenyl)-2-hydroxybenzoic acid,drugbank_id
+DB01015,Sulfamethoxazole,drugbank_id
+DB01016,Glibenclamide,drugbank_id
+DB01017,Minocycline,drugbank_id
+DB01018,Guanfacine,drugbank_id
+DB01019,Bethanechol,drugbank_id
+DB01020,Isosorbide Mononitrate,drugbank_id
+DB01021,Trichlormethiazide,drugbank_id
+DB01022,Phylloquinone,drugbank_id
+DB01023,Felodipine,drugbank_id
+DB01024,Mycophenolic Acid,drugbank_id
+DB01026,"1-(4-(4-((2-(2,4-Dichlorophenyl)-2-(1H-imidazol-1-ylmethyl)-1,3-dioxolan-4-yl)methoxy)phenyl)piperazin-1-yl)ethanone",drugbank_id
+DB01028,Methoxyflurane,drugbank_id
+DB01029,Irbesartan,drugbank_id
+DB01030,Topotecan,drugbank_id
+DB01032,Probenecid,drugbank_id
+DB01033,6-Mercaptopurine,drugbank_id
+DB01034,Cerulenin,drugbank_id
+DB01035,Procainamide,drugbank_id
+DB01036,Tolterodine,drugbank_id
+DB01037,Selegiline,drugbank_id
+DB01039,Fenofibrate,drugbank_id
+DB01041,Thalidomide,drugbank_id
+DB01042,Melphalan,drugbank_id
+DB01043,Memantine,drugbank_id
+DB01044,Gatifloxacin,drugbank_id
+DB01045,Rifampicin,drugbank_id
+DB01046,Lubiprostone,drugbank_id
+DB01047,Fluocinonide,drugbank_id
+DB01048,Abacavir,drugbank_id
+DB01050,"Ibuprofen, (+-)-",drugbank_id
+DB01051,Novobiocin,drugbank_id
+DB01053,Penicillin G,drugbank_id
+DB01054,Nitrendipine,drugbank_id
+DB01057,Echothiophate,drugbank_id
+DB01058,Praziquantel,drugbank_id
+DB01059,Norfloxacin,drugbank_id
+DB01060,Amoxicillin,drugbank_id
+DB01061,Azlocillin,drugbank_id
+DB01062,Oxybutynin,drugbank_id
+DB01063,Acetophenazine,drugbank_id
+DB01064,Isoproterenol,drugbank_id
+DB01065,Melatonin,drugbank_id
+DB01066,Cefditoren,drugbank_id
+DB01067,Glipizide,drugbank_id
+DB01068,Clonazepam,drugbank_id
+DB01069,Promethazine,drugbank_id
+DB01070,Dihydrotachysterol,drugbank_id
+DB01071,Mequitazine,drugbank_id
+DB01072,Atazanavir,drugbank_id
+DB01073,Fludarabine,drugbank_id
+DB01074,Perhexiline,drugbank_id
+DB01075,Diphenhydramine,drugbank_id
+DB01076,Atorvastatin,drugbank_id
+DB01077,Etidronic Acid,drugbank_id
+DB01078,Deslanoside,drugbank_id
+DB01080,Vigabatrin,drugbank_id
+DB01081,Diphenoxylate,drugbank_id
+DB01082,Streptomycin,drugbank_id
+DB01083,Orlistat,drugbank_id
+DB01084,Emedastine,drugbank_id
+DB01085,Pilocarpine,drugbank_id
+DB01086,Benzocaine,drugbank_id
+DB01087,Primaquine,drugbank_id
+DB01088,Iloprost,drugbank_id
+DB01089,Deserpidine,drugbank_id
+DB01090,Pentolinium,drugbank_id
+DB01091,Butenafine,drugbank_id
+DB01092,Ouabain,drugbank_id
+DB01093,Dimethyl Sulfoxide,drugbank_id
+DB01094,Hesperetin,drugbank_id
+DB01095,Fluvastatin,drugbank_id
+DB01096,Oxamniquine,drugbank_id
+DB01097,Leflunomide,drugbank_id
+DB01098,Rosuvastatin,drugbank_id
+DB01099,Flucytosine,drugbank_id
+DB01100,Pimozide,drugbank_id
+DB01101,Capecitabine,drugbank_id
+DB01102,Arbutamine,drugbank_id
+DB01103,(+-)-Quinacrine,drugbank_id
+DB01104,Sertraline,drugbank_id
+DB01105,Sibutramine,drugbank_id
+DB01106,Levocabastine,drugbank_id
+DB01107,Methyprylon,drugbank_id
+DB01108,Trilostane,drugbank_id
+DB01110,Miconazole,drugbank_id
+DB01111,Colistin methanesulfonic acid,drugbank_id
+DB01112,Cefuroxime,drugbank_id
+DB01113,Papaverine,drugbank_id
+DB01114,(+-)-Chlorpheniramine,drugbank_id
+DB01115,Nifedipine,drugbank_id
+DB01116,Trimethaphan,drugbank_id
+DB01117,"3-(4-(4-Chlorophenyl)cyclohexyl)-4-hydroxynaphthalene-1,2-dione",drugbank_id
+DB01118,Amiodarone,drugbank_id
+DB01119,Diazoxide,drugbank_id
+DB01120,Gliclazide,drugbank_id
+DB01121,Phenacemide,drugbank_id
+DB01122,Ambenonium,drugbank_id
+DB01124,Tolbutamide,drugbank_id
+DB01126,Dutasteride,drugbank_id
+DB01127,Econazole,smiles
+DB01128,Bicalutamide,drugbank_id
+DB01129,Rabeprazole,drugbank_id
+DB01130,Prednicarbate,drugbank_id
+DB01131,Proguanil,drugbank_id
+DB01132,Pioglitazone,drugbank_id
+DB01133,Tiludronic Acid,drugbank_id
+DB01135,Doxacurium,drugbank_id
+DB01136,Carvedilol,drugbank_id
+DB01137,Levofloxacin,drugbank_id
+DB01138,Sulfinpyrazone,drugbank_id
+DB01139,Cephapirin,drugbank_id
+DB01140,Cefadroxil,drugbank_id
+DB01141,Micafungin,drugbank_id
+DB01142,(Z)-Doxepin,drugbank_id
+DB01143,Amifostine,drugbank_id
+DB01144,Dichlorphenamide,drugbank_id
+DB01147,Cloxacillin,drugbank_id
+DB01149,Nefazodone,drugbank_id
+DB01150,"Cefprozil Anhydrous, (E)-",drugbank_id
+DB01151,Desipramine,drugbank_id
+DB01153,Sertaconazole,drugbank_id
+DB01154,Thiamylal,drugbank_id
+DB01155,Gemifloxacin,drugbank_id
+DB01156,Bupropion,drugbank_id
+DB01157,Trimetrexate,drugbank_id
+DB01158,Bretylium,drugbank_id
+DB01159,Halothane,drugbank_id
+DB01160,Dinoprost Tromethamine,drugbank_id
+DB01161,Chloroprocaine,drugbank_id
+DB01162,Terazosin,drugbank_id
+DB01164,Calcium Chloride,drugbank_id
+DB01165,Ofloxacin,drugbank_id
+DB01166,Cilostazol,drugbank_id
+DB01167,Itraconazole,drugbank_id
+DB01168,Procarbazine,drugbank_id
+DB01169,"Arsenic(III)oxide,arsenic trioxide,arsenous acid anhydride,arsenous acid,arsenic sesquioxide,white arsenic",drugbank_id
+DB01170,Guanethidine,drugbank_id
+DB01171,Moclobemide,drugbank_id
+DB01172,Kanamycin,drugbank_id
+DB01173,Orphenadrine,drugbank_id
+DB01174,Phenobarbital,drugbank_id
+DB01175,Escitalopram,drugbank_id
+DB01176,Cyclizine,drugbank_id
+DB01177,Idarubicin,drugbank_id
+DB01178,Chlormezanone,drugbank_id
+DB01179,Podophyllotoxin,drugbank_id
+DB01180,Reserpinine,drugbank_id
+DB01181,Ifosfamide,drugbank_id
+DB01182,Propafenone,drugbank_id
+DB01183,Naloxone,drugbank_id
+DB01184,Domperidone,drugbank_id
+DB01185,Fluoxymesterone,drugbank_id
+DB01186,Pergolide,drugbank_id
+DB01188,Ciclopirox,drugbank_id
+DB01189,Desflurane,drugbank_id
+DB01190,"Methyl 7-chloro-6,7,8-trideoxy-6-((hydroxy(1-methyl-4-propylpyrrolidin-2-yl)methylidene)amino)-1-thiooctopyranoside",drugbank_id
+DB01191,Dexfenfluramine,drugbank_id
+DB01192,Oxymorphone,drugbank_id
+DB01193,Acebutolol,drugbank_id
+DB01194,Brinzolamide,drugbank_id
+DB01195,Flecainide,drugbank_id
+DB01196,Estramustine,drugbank_id
+DB01197,Captopril,drugbank_id
+DB01198,Zopiclone,drugbank_id
+DB01199,Tubocurarine,drugbank_id
+DB01200,Bromocriptine,drugbank_id
+DB01201,Rifapentine,drugbank_id
+DB01202,Levetiracetam,drugbank_id
+DB01203,Nadolol,drugbank_id
+DB01204,Mitoxantrone,drugbank_id
+DB01205,Flumazenil,drugbank_id
+DB01206,Lomustine,drugbank_id
+DB01207,Ridogrel,drugbank_id
+DB01208,Sparfloxacin,drugbank_id
+DB01209,Dezocine,drugbank_id
+DB01210,Levobunolol,drugbank_id
+DB01211,Clarithromycin,drugbank_id
+DB01212,Ceftriaxone,drugbank_id
+DB01213,4-Methylpyrazole,drugbank_id
+DB01214,Metipranolol,drugbank_id
+DB01215,Estazolam,drugbank_id
+DB01216,Finasteride,drugbank_id
+DB01217,Anastrozole,drugbank_id
+DB01218,Halofantrine,drugbank_id
+DB01219,Dantrolene,drugbank_id
+DB01220,Rifaximin,drugbank_id
+DB01221,Ketamine,drugbank_id
+DB01222,Budesonide,drugbank_id
+DB01223,Aminophylline,drugbank_id
+DB01224,Quetiapine,drugbank_id
+DB01226,Mivacurium,drugbank_id
+DB01227,Levomethadyl Acetate,drugbank_id
+DB01228,Encainide,drugbank_id
+DB01229,Paclitaxel,drugbank_id
+DB01232,Saquinavir,drugbank_id
+DB01233,Metoclopramide,drugbank_id
+DB01234,Dexamethasone,drugbank_id
+DB01235,Levodopa,drugbank_id
+DB01236,Sevoflurane,drugbank_id
+DB01238,Aripiprazole,drugbank_id
+DB01239,Chlorprothixene,drugbank_id
+DB01240,Prostacyclin,drugbank_id
+DB01241,Gemfibrozil,drugbank_id
+DB01242,Clomipramine,drugbank_id
+DB01243,Chloroxine,drugbank_id
+DB01244,Bepridil,drugbank_id
+DB01245,Decamethonium,drugbank_id
+DB01246,(+-)-Trimeprazine,drugbank_id
+DB01247,Isocarboxazid,drugbank_id
+DB01248,Docetaxel,drugbank_id
+DB01249,Iodixanol,drugbank_id
+DB01250,Olsalazine,drugbank_id
+DB01251,Gliquidone,drugbank_id
+DB01252,Mitiglinide,drugbank_id
+DB01253,Ergometrine,drugbank_id
+DB01254,Dasatinib,drugbank_id
+DB01255,Lisdexamfetamine,drugbank_id
+DB01256,Retapamulin,drugbank_id
+DB01259,Lapatinib,drugbank_id
+DB01260,Desonide,drugbank_id
+DB01261,Sitagliptin,drugbank_id
+DB01262,5-Aza-2'-deoxycytidine,drugbank_id
+DB01263,Posaconazole,drugbank_id
+DB01264,Darunavir,drugbank_id
+DB01267,Paliperidone,drugbank_id
+DB01268,Sunitinib,drugbank_id
+DB01273,"5,8,14-Triazatetracyclo[10.3.1.02,11.04,9]hexadeca-2,4,6,8,10-pentaene",drugbank_id
+DB01274,Arformoterol,drugbank_id
+DB01275,Hydralazine,drugbank_id
+DB01280,Nelarabine,drugbank_id
+DB01282,Carbetocin,drugbank_id
+DB01283,Lumiracoxib,drugbank_id
+DB01284,Sysmehfrwgkpvgkkrrpvkvyp,drugbank_id
+DB01288,Fenoterol,drugbank_id
+DB01289,Glisoxepide,drugbank_id
+DB01291,Pirbuterol,drugbank_id
+DB01294,Pepto-bismol,drugbank_id
+DB01295,Bevantolol,drugbank_id
+DB01296,D-Glucosamine,smiles
+DB01297,Practolol,drugbank_id
+DB01298,Sulfacytine,drugbank_id
+DB01299,Sulfadoxine,drugbank_id
+DB01301,Rolitetracycline,drugbank_id
+DB01303,Oxtriphylline,drugbank_id
+DB01319,Fosamprenavir,drugbank_id
+DB01320,Fosphenytoin,drugbank_id
+DB01321,Josamycin,drugbank_id
+DB01324,Polythiazide,drugbank_id
+DB01325,Quinethazone,drugbank_id
+DB01326,Cefamandole,drugbank_id
+DB01327,Cefazolin,drugbank_id
+DB01328,Cefonicid,drugbank_id
+DB01329,Cefoperazone,drugbank_id
+DB01330,Cefotetan,drugbank_id
+DB01331,Cefoxitin,drugbank_id
+DB01332,Ceftizoxime,drugbank_id
+DB01333,Cephradine,drugbank_id
+DB01336,Metocurine,drugbank_id
+DB01337,Pancuronium,drugbank_id
+DB01338,Pipecuronium,drugbank_id
+DB01339,Vecuronium,drugbank_id
+DB01340,Cilazapril,drugbank_id
+DB01345,Potassium Cation,drugbank_id
+DB01348,Spirapril,drugbank_id
+DB01349,Tasosartan,drugbank_id
+DB01351,Amobarbital,drugbank_id
+DB01353,Butobarbital,drugbank_id
+DB01355,Hexobarbital,drugbank_id
+DB01356,Lithium Cation,drugbank_id
+DB01357,Mestranol,drugbank_id
+DB01359,Penbutolol,drugbank_id
+DB01362,Iohexol,drugbank_id
+DB01364,Ephedrine,drugbank_id
+DB01365,Mephentermine,drugbank_id
+DB01366,Procaterol free base,drugbank_id
+DB01367,Rasagiline,drugbank_id
+DB01369,Quinupristin,drugbank_id
+DB01370,Aluminum,drugbank_id
+DB01377,Magnesium monoxide,drugbank_id
+DB01378,Magnesium Cation,drugbank_id
+DB01380,Cortisone Acetate,drugbank_id
+DB01384,Paramethasone,drugbank_id
+DB01390,Sodium Bicarbonate,drugbank_id
+DB01392,Yohimbine,drugbank_id
+DB01393,Bezafibrate,drugbank_id
+DB01394,"N-(5,6,7,9-Tetrahydro-1,2,3,10-tetramethoxy-9-oxobenzo(a)heptalen-7-yl)acetamide",drugbank_id
+DB01395,Drospirenone,drugbank_id
+DB01396,Digitoxin,drugbank_id
+DB01397,(T-4)-Bis(2-(hydroxy-kappaO)benzoato-kappaO)magnesium,drugbank_id
+DB01399,Salsalate,drugbank_id
+DB01400,Neostigmine,drugbank_id
+DB01401,Choline Magnesium Trisalicylate,drugbank_id
+DB01403,Levomepromazine,drugbank_id
+DB01406,Danazol,drugbank_id
+DB01407,Clenbuterol,drugbank_id
+DB01408,Bambuterol,drugbank_id
+DB01409,(3H)tiotropium,drugbank_id
+DB01410,Ciclesonide,drugbank_id
+DB01411,Pranlukast,drugbank_id
+DB01412,Theobromine,drugbank_id
+DB01413,Cefepime,drugbank_id
+DB01414,Cefacetrile,drugbank_id
+DB01415,Ceftibuten,drugbank_id
+DB01416,Cefpodoxime,drugbank_id
+DB01418,Acenocoumarol,drugbank_id
+DB01420,Testosterone Propionate,drugbank_id
+DB01421,Paromomycin,drugbank_id
+DB01422,Nitroxoline,drugbank_id
+DB01423,Stepronin,drugbank_id
+DB01424,Aminopyrine,drugbank_id
+DB01426,Ajmaline,drugbank_id
+DB01427,Amrinone,drugbank_id
+DB01429,Aprindine,smiles
+DB01431,Allylestrenol,drugbank_id
+DB01433,Methadyl Acetate,drugbank_id
+DB01435,Antipyrine,drugbank_id
+DB01436,Alfacalcidol,drugbank_id
+DB01437,Glutethimide,drugbank_id
+DB01438,Phenazopyridine,drugbank_id
+DB01440,4-Hydroxybutyric Acid,drugbank_id
+DB01452,Heroin,drugbank_id
+DB01463,Fencamfamine,drugbank_id
+DB01466,Ethylmorphine,drugbank_id
+DB01489,Camazepam,drugbank_id
+DB01501,Difenoxin,drugbank_id
+DB01511,Delorazepam,drugbank_id
+DB01544,Flunitrazepam,drugbank_id
+DB01545,Ethyl Loflazepate,drugbank_id
+DB01551,Dihydrocodeine,drugbank_id
+DB01553,Cloxazolam,drugbank_id
+DB01558,Bromazepam,drugbank_id
+DB01559,Clotiazepam,drugbank_id
+DB01563,Chloral Hydrate,drugbank_id
+DB01567,Fludiazepam,drugbank_id
+DB01575,Kaolin,drugbank_id
+DB01576,Dextroamphetamine,drugbank_id
+DB01577,Methamphetamine,drugbank_id
+DB01578,"3-Acetamido-2,4,6-triiodo-5-(N-methylacetamido)-N-((2R,3R,4S,5R)-3,4,5,6-tetrahydroxy-1-oxohexan-2-YL)benzamide",drugbank_id
+DB01579,Phendimetrazine,drugbank_id
+DB01580,Oxprenolol,drugbank_id
+DB01581,Sulfamerazine,drugbank_id
+DB01582,Sulfamethazine,drugbank_id
+DB01583,Liotrix,drugbank_id
+DB01586,Ursodeoxycholic Acid,drugbank_id
+DB01587,Ketazolam,drugbank_id
+DB01588,Prazepam,drugbank_id
+DB01589,Quazepam,drugbank_id
+DB01590,Everolimus,drugbank_id
+DB01591,Solifenacin,drugbank_id
+DB01592,Iron,drugbank_id
+DB01595,Nitrazepam,drugbank_id
+DB01597,Cilastatin,drugbank_id
+DB01598,Imipenem,drugbank_id
+DB01599,Probucol,drugbank_id
+DB01600,Tiaprofenic Acid,drugbank_id
+DB01601,Lopinavir,drugbank_id
+DB01602,Bacampicillin,drugbank_id
+DB01603,Methicillin,drugbank_id
+DB01604,Pivampicillin,drugbank_id
+DB01605,Pivmecillinam,drugbank_id
+DB01606,Tazobactam,drugbank_id
+DB01607,Ticarcillin,drugbank_id
+DB01608,Periciazine,drugbank_id
+DB01609,Deferasirox,drugbank_id
+DB01610,Valganciclovir,drugbank_id
+DB01611,Hydroxychloroquine,drugbank_id
+DB01612,Pentyl nitrite,drugbank_id
+DB01613,Erythrityl Tetranitrate,drugbank_id
+DB01614,Acepromazine,drugbank_id
+DB01615,Aceprometazine,drugbank_id
+DB01618,Molindone,drugbank_id
+DB01619,Phenindamine,drugbank_id
+DB01620,Pheniramine,drugbank_id
+DB01621,Pipotiazine,drugbank_id
+DB01622,Thioproperazine,drugbank_id
+DB01623,Thiothixene,drugbank_id
+DB01624,Zuclopenthixol,drugbank_id
+DB01626,Pargyline,drugbank_id
+DB01627,Lincomycin,drugbank_id
+DB01628,Etoricoxib,drugbank_id
+DB01656,Roflumilast,drugbank_id
+DB01685,Topiroxostat,drugbank_id
+DB01708,Dehydroepiandrosterone,drugbank_id
+DB01764,Dalfopristin,drugbank_id
+DB01878,Benzophenone,drugbank_id
+DB02187,Equilin,drugbank_id
+DB02300,Calcipotriol,drugbank_id
+DB02513,Thymol,drugbank_id
+DB02546,Vorinostat,drugbank_id
+DB02638,Terlipressin,drugbank_id
+DB02659,Cholic Acid,drugbank_id
+DB02701,Nicotinamide,drugbank_id
+DB02703,Fusidic Acid,drugbank_id
+DB02709,Resveratrol,drugbank_id
+DB02959,Oxitriptan,drugbank_id
+DB03128,Acetylcholine,drugbank_id
+DB03585,Oxazolidin,drugbank_id
+DB03615,Ribostamycin,drugbank_id
+DB03619,Deoxycholic Acid,drugbank_id
+DB03754,Tris(hydroxymethyl)aminomethane,drugbank_id
+DB03756,Doconexent,drugbank_id
+DB03793,Benzoic Acid,drugbank_id
+DB03796,Palmitic Acid,drugbank_id
+DB04272,Citric Acid,drugbank_id
+DB04339,Carbocysteine,drugbank_id
+DB04398,Lactic Acid,drugbank_id
+DB04552,Niflumic Acid,drugbank_id
+DB04570,Moxalactam,drugbank_id
+DB04571,Trimethylpsoralen,drugbank_id
+DB04572,Thiotepa,drugbank_id
+DB04573,Estriol,drugbank_id
+DB04574,Estrone Sulfate,drugbank_id
+DB04575,Quinestrol,drugbank_id
+DB04576,Fleroxacin,drugbank_id
+DB04711,Adipiodon,drugbank_id
+DB04743,Nimesulide,drugbank_id
+DB04786,Suramin,drugbank_id
+DB04794,Bifonazole,drugbank_id
+DB04835,(3H)maraviroc,drugbank_id
+DB04839,Cyproterone Acetate,drugbank_id
+DB04840,Debrisoquine,drugbank_id
+DB04841,Flunarizine,drugbank_id
+DB04842,Fluspirilene,drugbank_id
+DB04844,Tetrabenazine,drugbank_id
+DB04845,Ixabepilone,drugbank_id
+DB04846,Celiprolol,drugbank_id
+DB04854,Febuxostat,drugbank_id
+DB04855,Dronedarone,drugbank_id
+DB04861,Nebivolol,drugbank_id
+DB04865,Omacetaxine Mepesuccinate,drugbank_id
+DB04868,Nilotinib,drugbank_id
+DB04871,Lorcaserin,drugbank_id
+DB04876,Vildagliptin,drugbank_id
+DB04878,Voglibose,drugbank_id
+DB04894,Vapreotide,drugbank_id
+DB04896,"2-(Aminomethyl)-N,N-diethyl-1-phenylcyclopropane-1-carboxamide",drugbank_id
+DB04898,Ximelagatran,drugbank_id
+DB04908,Flibanserin,drugbank_id
+DB04911,Oritavancin,drugbank_id
+DB04918,Ceftobiprole,drugbank_id
+DB04920,"3,5-Pyridinedicarboxylic acid, 4-(2,3-dichlorophenyl)-1,4-dihydro-2,6-dimethyl-, 3-methyl 5-((1-oxobutoxy)methyl) ester",drugbank_id
+DB04930,Permethrin,drugbank_id
+DB04938,Ospemifene,drugbank_id
+DB04946,Iloperidone,drugbank_id
+DB04948,Lofexidine,drugbank_id
+DB04951,Pirfenidone,drugbank_id
+DB04953,Ezogabine,drugbank_id
+DB04967,Lucanthone,drugbank_id
+DB05015,Belinostat,drugbank_id
+DB05039,Indacaterol,drugbank_id
+DB05109,Trabectedin,drugbank_id
+DB05219,Crisaborole,drugbank_id
+DB05239,Cobimetinib,drugbank_id
+DB05245,Silver Sulfadiazine,drugbank_id
+DB05246,Methsuximide,drugbank_id
+DB05260,Gallium nitrate,drugbank_id
+DB05265,Ecabet,drugbank_id
+DB05266,Ibudilast,drugbank_id
+DB05271,Rotigotine,drugbank_id
+DB05294,Vandetanib,drugbank_id
+DB05316,Pimavanserin,drugbank_id
+DB05351,Dexlansoprazole,drugbank_id
+DB05381,Histamine,drugbank_id
+DB05521,Telaprevir,drugbank_id
+DB05528,Unii-9GJ8S4GU0M,drugbank_id
+DB05541,Brivaracetam,drugbank_id
+DB05630,Sodium stibogluconate nonahydrate,drugbank_id
+DB05676,Apremilast,drugbank_id
+DB05812,Abiraterone,drugbank_id
+DB05990,Obeticholic Acid,drugbank_id
+DB06016,Cariprazine,drugbank_id
+DB06144,Sertindole,drugbank_id
+DB06145,"[(4R,5S,6S,7R,9R,10R,11E,13E,16R)-6-{[(2S,3R,4R,5S,6R)-5-{[(2S,4R,5S,6S)-4,5-dihydroxy-4,6-dimethyloxan-2-yl]oxy}-4-(dimethylamino)-3-hydroxy-6-methyloxan-2-yl]oxy}-10-{[(2R,5S,6S)-5-(dimethylamino)-6-methyloxan-2-yl]oxy}-4-hydroxy-5-methoxy-9,16-dimethyl-2-oxo-1-oxacyclohexadeca-11,13-dien-7-yl]acetaldehyde",drugbank_id
+DB06147,Sulfathiazole,drugbank_id
+DB06148,Mianserin,drugbank_id
+DB06150,Sulfadimethoxine,drugbank_id
+DB06152,Nylidrin,drugbank_id
+DB06153,Pizotifen,drugbank_id
+DB06154,Pentaerythritol Tetranitrate,drugbank_id
+DB06155,Rimonabant,drugbank_id
+DB06176,Romidepsin,drugbank_id
+DB06193,Pixantrone,drugbank_id
+DB06196,Icatibant,drugbank_id
+DB06201,Rufinamide,drugbank_id
+DB06202,Lasofoxifene,drugbank_id
+DB06203,Alogliptin,drugbank_id
+DB06204,Tapentadol,drugbank_id
+DB06206,Sugammadex,drugbank_id
+DB06207,Silodosin,drugbank_id
+DB06209,Prasugrel,drugbank_id
+DB06210,Chembl461101,drugbank_id
+DB06211,Doripenem,drugbank_id
+DB06212,Samsca,drugbank_id
+DB06213,Regadenoson,drugbank_id
+DB06216,Schembl29374126,drugbank_id
+DB06217,Vernakalant,drugbank_id
+DB06218,Lacosamide,drugbank_id
+DB06228,Rivaroxaban,drugbank_id
+DB06237,Avanafil,drugbank_id
+DB06243,Eflornithine,drugbank_id
+DB06261,5-Aminolevulinic acid hexyl ester,drugbank_id
+DB06262,Droxidopa,drugbank_id
+DB06263,Amrubicin,drugbank_id
+DB06264,Tolperisone,drugbank_id
+DB06267,Udenafil,drugbank_id
+DB06268,Sitaxentan,drugbank_id
+DB06274,Alvimopan,drugbank_id
+DB06282,Levocetirizine,drugbank_id
+DB06287,42-[3-Hydroxy-2-(hydroxymethyl)-2-methylpropanoate]rapamycin,drugbank_id
+DB06288,Amisulpride,drugbank_id
+DB06290,Unii-9WS5RD66HZ,drugbank_id
+DB06292,Dapagliflozin,drugbank_id
+DB06335,Saxagliptin,drugbank_id
+DB06401,Bazedoxifene,drugbank_id
+DB06402,Telavancin,drugbank_id
+DB06403,Ambrisentan,drugbank_id
+DB06410,Doxercalciferol,drugbank_id
+DB06412,Oxymetholone,drugbank_id
+DB06413,Armodafinil,drugbank_id
+DB06414,Etravirine,drugbank_id
+DB06441,Cangrelor,drugbank_id
+DB06480,Prucalopride,drugbank_id
+DB06589,Pazopanib,drugbank_id
+DB06594,Agomelatine,drugbank_id
+DB06595,Midostaurin,drugbank_id
+DB06603,Panobinostat,drugbank_id
+DB06605,Apixaban,smiles
+DB06616,Bosutinib,drugbank_id
+DB06626,Axitinib,drugbank_id
+DB06636,Isavuconazonium,drugbank_id
+DB06637,4-Aminopyridine,drugbank_id
+DB06654,Safinamide,drugbank_id
+DB06663,Pasireotide,drugbank_id
+DB06684,Vilazodone,drugbank_id
+DB06689,Monoethanolamine Oleate,drugbank_id
+DB06690,Nitrous Oxide,drugbank_id
+DB06691,Pyrilamine,drugbank_id
+DB06694,Xylometazoline,drugbank_id
+DB06695,Dabigatran Etexilate,drugbank_id
+DB06696,Arbekacin,drugbank_id
+DB06697,Artemether,drugbank_id
+DB06698,Betahistine,drugbank_id
+DB06699,Degarelix,drugbank_id
+DB06700,Desvenlafaxine,drugbank_id
+DB06701,Dexmethylphenidate,drugbank_id
+DB06702,Fesoterodine,drugbank_id
+DB06704,3-Iodobenzylguanidine,drugbank_id
+DB06706,Isometheptene,drugbank_id
+DB06707,Levonordefrin,drugbank_id
+DB06708,Lumefantrine,drugbank_id
+DB06709,Methacholine,drugbank_id
+DB06710,Methyltestosterone,drugbank_id
+DB06711,Naphazoline,drugbank_id
+DB06712,Nilvadipine,drugbank_id
+DB06713,Norelgestromin,drugbank_id
+DB06715,Potassium Iodide,drugbank_id
+DB06716,Fospropofol,drugbank_id
+DB06717,Fosaprepitant,drugbank_id
+DB06718,Stanozolol,drugbank_id
+DB06723,Aluminum Hydroxide,drugbank_id
+DB06724,Calcium Carbonate,drugbank_id
+DB06725,Lornoxicam,drugbank_id
+DB06729,Sulfaphenazole,drugbank_id
+DB06730,Gestodene,drugbank_id
+DB06736,Aceclofenac,drugbank_id
+DB06737,Zaltoprofen,drugbank_id
+DB06738,Ketobemidone,drugbank_id
+DB06739,Seratrodast,drugbank_id
+DB06742,Ambroxol,smiles
+DB06764,(+-)-Tetrahydrozoline,drugbank_id
+DB06766,Alcaftadine,drugbank_id
+DB06767,Ammonium Chloride,drugbank_id
+DB06769,Bendamustine,drugbank_id
+DB06770,Benzyl Alcohol,drugbank_id
+DB06771,Besifloxacin,drugbank_id
+DB06772,Cabazitaxel,drugbank_id
+DB06774,Capsaicin,drugbank_id
+DB06777,Chenodeoxycholic Acid,drugbank_id
+DB06781,Difluprednate,drugbank_id
+DB06782,Dimercaprol,drugbank_id
+DB06786,Halcinonide,drugbank_id
+DB06788,Histrelin Acetate,drugbank_id
+DB06789,Hydroxyprogesterone Caproate,drugbank_id
+DB06791,Somatuline,drugbank_id
+DB06792,Lanthanum carbonate anhydrous,drugbank_id
+DB06794,Lodoxamide,drugbank_id
+DB06795,Mafenide,drugbank_id
+DB06799,Hexamethylenetetramine,drugbank_id
+DB06800,Methylnaltrexone [VANDF],drugbank_id
+DB06802,Nepafenac,drugbank_id
+DB06803,Niclosamide,drugbank_id
+DB06804,Nonaethylene Glycol Nonylphenyl Ether,drugbank_id
+DB06810,Mithramycin,drugbank_id
+DB06813,Pralatrexate,drugbank_id
+DB06816,Pyrvinium,drugbank_id
+DB06817,Raltegravir,drugbank_id
+DB06819,4-Phenylbutyric Acid,drugbank_id
+DB06820,Sulconazole,drugbank_id
+DB06824,Triethylenetetramine,drugbank_id
+DB06825,Triptorelin,drugbank_id
+DB06826,Unoprostone,drugbank_id
+DB06827,Viomycin,drugbank_id
+DB07615,Tranilast,drugbank_id
+DB08439,Parecoxib,drugbank_id
+DB08795,Azidocillin,drugbank_id
+DB08796,Pipazethate,drugbank_id
+DB08797,Salicylamide,drugbank_id
+DB08798,Sulfamoxole,drugbank_id
+DB08799,Antazoline,drugbank_id
+DB08800,Chloropyramine,drugbank_id
+DB08801,(+-)-Dimethindene,drugbank_id
+DB08802,Isothipendyl,drugbank_id
+DB08804,Nandrolone Decanoate,drugbank_id
+DB08806,Roxatidine acetate,drugbank_id
+DB08807,Bopindolol,drugbank_id
+DB08808,Bupranolol,drugbank_id
+DB08811,Tofisopam,drugbank_id
+DB08814,Triflusal,drugbank_id
+DB08815,Lurasidone,drugbank_id
+DB08816,Ticagrelor,drugbank_id
+DB08819,Tafluprost,drugbank_id
+DB08820,Ivacaftor,drugbank_id
+DB08822,Azilsartan Medoxomil,drugbank_id
+DB08824,Ioflupane I-123,drugbank_id
+DB08826,Deferiprone,drugbank_id
+DB08827,Lomitapide,drugbank_id
+DB08828,Vismodegib,drugbank_id
+DB08860,Pitavastatin,drugbank_id
+DB08864,Rilpivirine,drugbank_id
+DB08865,Crizotinib,drugbank_id
+DB08867,Ulipristal,drugbank_id
+DB08868,Fingolimod,drugbank_id
+DB08869,CID 56928011,drugbank_id
+DB08871,Eribulin,drugbank_id
+DB08872,Gabapentin Enacarbil,drugbank_id
+DB08873,Boceprevir,drugbank_id
+DB08874,Fidaxomicin,drugbank_id
+DB08875,Cabozantinib,drugbank_id
+DB08877,Ruxolitinib,drugbank_id
+DB08880,Teriflunomide,drugbank_id
+DB08881,Vemurafenib,drugbank_id
+DB08882,Linagliptin,drugbank_id
+DB08883,Perampanel,drugbank_id
+DB08884,Gadoxetate,drugbank_id
+DB08887,Icosapent Ethyl,drugbank_id
+DB08889,Carfilzomib,drugbank_id
+DB08893,Mirabegron,drugbank_id
+DB08895,Tofacitinib,drugbank_id
+DB08896,Regorafenib,drugbank_id
+DB08897,Aclidinium,drugbank_id
+DB08899,Enzalutamide,drugbank_id
+DB08901,Ponatinib,drugbank_id
+DB08903,Bedaquiline,drugbank_id
+DB08905,Formestane,drugbank_id
+DB08906,Fluticasone Furoate,drugbank_id
+DB08907,Canagliflozin,drugbank_id
+DB08908,Dimethyl Fumarate,drugbank_id
+DB08909,Glycerol Phenylbutyrate,drugbank_id
+DB08910,Pomalidomide,drugbank_id
+DB08911,Trametinib,drugbank_id
+DB08912,Dabrafenib,drugbank_id
+DB08913,,unresolved
+DB08916,Afatinib,drugbank_id
+DB08918,Levomilnacipran,drugbank_id
+DB08922,Perospirone,drugbank_id
+DB08930,Dolutegravir,drugbank_id
+DB08931,Riociguat,drugbank_id
+DB08932,Macitentan,drugbank_id
+DB08933,Luliconazole,drugbank_id
+DB08934,Sofosbuvir,drugbank_id
+DB08938,Magaldrate,drugbank_id
+DB08941,Isoxsuprine,drugbank_id
+DB08943,Isoconazole,drugbank_id
+DB08947,Iopamidol,drugbank_id
+DB08954,Ifenprodil,drugbank_id
+DB08957,Hexoprenaline,drugbank_id
+DB08958,Hexetidine,drugbank_id
+DB08964,Gemeprost,drugbank_id
+DB08965,Fusafungine,drugbank_id
+DB08967,"10-(2-(Dimethylamino)propyl)-N,N-dimethyl-10H-phenothiazine-2-sulfonamide",drugbank_id
+DB08970,Fluprednidene,drugbank_id
+DB08971,Fluocortolone,drugbank_id
+DB08974,Flubendazole,drugbank_id
+DB08976,Floctafenine,drugbank_id
+DB08981,Fenbufen,drugbank_id
+DB08983,Etofibrate,drugbank_id
+DB08984,Etofenamate,drugbank_id
+DB08987,Etidocaine,drugbank_id
+DB08991,Epirizole,drugbank_id
+DB08992,Eperisone,drugbank_id
+DB08993,Enviomycin,drugbank_id
+DB08994,Ditazole,drugbank_id
+DB08996,Dimetacrine,drugbank_id
+DB09000,Cyamemazine,drugbank_id
+DB09008,Cephaloridine,drugbank_id
+DB09009,Articaine,drugbank_id
+DB09014,Captodiame,drugbank_id
+DB09015,Canrenoic Acid,drugbank_id
+DB09017,Brotizolam,drugbank_id
+DB09018,Bromopride,drugbank_id
+DB09020,Bisacodyl,drugbank_id
+DB09021,Benzoctamine,drugbank_id
+DB09026,Aliskiren,drugbank_id
+DB09027,Ledipasvir,drugbank_id
+DB09030,Vorapaxar,drugbank_id
+DB09031,Miltefosine,drugbank_id
+DB09034,Suvorexant,drugbank_id
+DB09038,Empagliflozin,drugbank_id
+DB09039,"N-((1R,2R)-2-(2,3-Dihydro-1,4-benzodioxin-6-yl)-2-hydroxy-1-(1-pyrrolidinylmethyl)ethyl)octanamide",drugbank_id
+DB09040,Efinaconazole,drugbank_id
+DB09041,Tavaborole,drugbank_id
+DB09042,Tedizolid Phosphate,drugbank_id
+DB09047,Finafloxacin,drugbank_id
+DB09048,Netupitant,drugbank_id
+DB09049,Naloxegol,drugbank_id
+DB09053,Ibrutinib,drugbank_id
+DB09054,Idelalisib,drugbank_id
+DB09055,Acipimox,drugbank_id
+DB09060,Avibactam,drugbank_id
+DB09061,Cannabidiol,drugbank_id
+DB09063,Ceritinib,drugbank_id
+DB09065,Cobicistat,drugbank_id
+DB09067,Corticorelin Ovine Triflutate,drugbank_id
+DB09068,Vortioxetine,drugbank_id
+DB09069,Trimetazidine,drugbank_id
+DB09070,Tibolone,drugbank_id
+DB09071,Tasimelteon,drugbank_id
+DB09072,Sodium Oxybate,drugbank_id
+DB09073,Palbociclib,drugbank_id
+DB09074,Olaparib,drugbank_id
+DB09075,Edoxaban,drugbank_id
+DB09076,Umeclidinium,drugbank_id
+DB09078,Lenvatinib,drugbank_id
+DB09079,Nintedanib,drugbank_id
+DB09080,Olodaterol,drugbank_id
+DB09082,Vilanterol,drugbank_id
+DB09083,Ivabradine,drugbank_id
+DB09084,Benzydamine,drugbank_id
+DB09085,Tetracaine,drugbank_id
+DB09087,Potassium Alum,drugbank_id
+DB09090,Pinaverium,drugbank_id
+DB09091,Tixocortol,drugbank_id
+DB09093,Chlortetracycline,drugbank_id
+DB09094,Podophyllum (resin),drugbank_id
+DB09095,Diflucortolone,drugbank_id
+DB09096,Benzoyl Peroxide,drugbank_id
+DB09097,Quinagolide,drugbank_id
+DB09099,Somatostatin,drugbank_id
+DB09101,Elvitegravir,drugbank_id
+DB09102,Daclatasvir,drugbank_id
+DB09104,Magnesium Hydroxide,drugbank_id
+DB09112,Nitrous Acid,drugbank_id
+DB09117,Paraldehyde,drugbank_id
+DB09118,Stiripentol,drugbank_id
+DB09119,Eslicarbazepine Acetate,drugbank_id
+DB09120,Zucapsaicin,drugbank_id
+DB09123,Dienogest,drugbank_id
+DB09124,Medrogestone,drugbank_id
+DB09125,Tripotassium citrate,drugbank_id
+DB09128,Brexpiprazole,drugbank_id
+DB09130,Copper,drugbank_id
+DB09134,Ioversol,drugbank_id
+DB09135,Ioxilan,drugbank_id
+DB09137,Choletec,drugbank_id
+DB09138,Technetium (99Mtc) Medronic Acid,drugbank_id
+DB09143,Sonidegib,drugbank_id
+DB09146,Succharated ferric oxide,drugbank_id
+DB09147,Ferric Pyrophosphate,drugbank_id
+DB09153,Sodium Chloride,drugbank_id
+DB09154,Trisodium citrate,drugbank_id
+DB09156,Iopromide,drugbank_id
+DB09161,Technetium (99mTc) sestamibi,drugbank_id
+DB09162,Ferric citrate,drugbank_id
+DB09166,Etizolam,drugbank_id
+DB09167,Dosulepin,drugbank_id
+DB09183,Dasabuvir,drugbank_id
+DB09185,Viloxazine,drugbank_id
+DB09198,Lobeglitazone,drugbank_id
+DB09204,Arotinolol,drugbank_id
+DB09209,Pholcodine,drugbank_id
+DB09210,Piracetam,drugbank_id
+DB09211,Limaprost,drugbank_id
+DB09212,Loxoprofen,drugbank_id
+DB09214,Dexketoprofen,drugbank_id
+DB09215,Droxicam,drugbank_id
+DB09216,Tolfenamic Acid,drugbank_id
+DB09218,Clonixin,drugbank_id
+DB09220,Nicorandil,drugbank_id
+DB09221,[(2S)-2-[(3-Aminopropanoyl)azanidyl-kappaN]-3-(1H-imidazol-5-yl)propanoato-kappaO]zinc,drugbank_id
+DB09223,Blonanserin,drugbank_id
+DB09224,Melperone,drugbank_id
+DB09225,Zotepine,drugbank_id
+DB09227,Barnidipine,drugbank_id
+DB09230,Azelnidipine,drugbank_id
+DB09231,Benidipine,drugbank_id
+DB09232,Cilnidipine,drugbank_id
+DB09235,Efonidipine,drugbank_id
+DB09236,Lacidipine,drugbank_id
+DB09238,Manidipine,drugbank_id
+DB09241,Methylene Blue,drugbank_id
+DB09242,Moxonidine,drugbank_id
+DB09244,Pirlindole,drugbank_id
+DB09245,Toloxatone,drugbank_id
+DB09256,Tegafur,drugbank_id
+DB09257,Gimeracil,drugbank_id
+DB09262,Imidafenacin,drugbank_id
+DB09265,CID 131704317,drugbank_id
+DB09267,Strontium Ranelate,drugbank_id
+DB09268,Picosulfuric acid,drugbank_id
+DB09269,Phenylacetic Acid,drugbank_id
+DB09270,Coenzyme Q10,drugbank_id
+DB09272,Eluxadoline,drugbank_id
+DB09273,Doxofylline,drugbank_id
+DB09274,Artesunate,drugbank_id
+DB09275,Bismuth Subcitrate Potassium,drugbank_id
+DB09276,Gold Sodium Thiomalate,drugbank_id
+DB09277,Choline chloride C-11,drugbank_id
+DB09278,Methane,drugbank_id
+DB09279,Fimasartan,drugbank_id
+DB09280,Lumacaftor,drugbank_id
+DB09281,Magnesium Trisilicate,drugbank_id
+DB09282,Molsidomine,drugbank_id
+DB09283,Trapidil,drugbank_id
+DB09285,Morniflumate,drugbank_id
+DB09286,Pipamperone,drugbank_id
+DB09288,Propacetamol,drugbank_id
+DB09289,Tianeptine,drugbank_id
+DB09290,Ramosetron,drugbank_id
+DB09291,Rolapitant,drugbank_id
+DB09292,Sacubitril,drugbank_id
+DB09293,Iodide Ion I-131,drugbank_id
+DB09295,Talniflumate,drugbank_id
+DB09296,Ombitasvir,drugbank_id
+DB09297,Paritaprevir,drugbank_id
+DB09300,Butylscopolamine,drugbank_id
+DB09320,Penicillin G Procaine,drugbank_id
+DB09321,Desitin,drugbank_id
+DB09322,Zinc Sulfate,drugbank_id
+DB09323,"N,N'-dibenzylethane-1,2-diaminium bis{2,2-dimethyl-6beta-(phenylacetamido)penam-3alpha-carboxylate}",drugbank_id
+DB09324,Sulbactam,drugbank_id
+DB09330,Osimertinib,drugbank_id
+DB09338,[3-[[2-(Carboxymethoxy)benzoyl]amino]-2-methoxypropyl]mercury;hydrate,drugbank_id
+DB09342,Propoxycaine,drugbank_id
+DB09343,Tipiracil,drugbank_id
+DB09345,Pramoxine,drugbank_id
+DB09352,Hydroxyamfetamine,drugbank_id
+DB09389,Norgestrel,drugbank_id
+DB09396,Propoxyphene Napsylate,drugbank_id
+DB09414,"Potassium Phosphate, Dibasic",drugbank_id
+DB09449,Monosodium phosphate,drugbank_id
+DB09462,Glycerol,drugbank_id
+DB09477,Enalaprilat,drugbank_id
+DB09488,Acrivastine,drugbank_id
+DB09499,Thiosulfuric acid,drugbank_id
+DB09516,4-Methoxyphenol,drugbank_id
+DB09536,Titanium dioxide,drugbank_id
+DB09543,Methyl Salicylate,drugbank_id
+DB09555,Dexchlorpheniramine Maleate,drugbank_id
+DB09561,Sodium Glycerophosphate,drugbank_id
+DB09570,Ixazomib,drugbank_id
+DB11079,Trolamine Salicylate,drugbank_id
+DB11093,Tricalcium Citrate,drugbank_id
+DB11106,Pamabrom,drugbank_id
+DB11121,"4-Chloro-3,5-dimethylphenol",drugbank_id
+DB11126,Calcium Gluconate,drugbank_id
+DB11135,Selenium,drugbank_id
+DB11136,Chromium,drugbank_id
+DB11148,Butyl 4-aminobenzoate,drugbank_id
+DB11156,Pyrantel,drugbank_id
+DB11231,Lycopene,drugbank_id
+DB11235,Thonzylamine,drugbank_id
+DB11239,Aluminum Sulfate,drugbank_id
+DB11254,Hexylresorcinol,drugbank_id
+DB11256,L-Methylfolate,drugbank_id
+DB11268,"3,4-Dihydroxybenzaldehyde",drugbank_id
+DB11315,N-Methylscopolamine,drugbank_id
+DB11342,Alumina,drugbank_id
+DB11348,Tricalcium Phosphate,drugbank_id
+DB11362,Selexipag,drugbank_id
+DB11363,Alectinib,drugbank_id
+DB11560,Lesinurad,drugbank_id
+DB11574,Elbasvir,drugbank_id
+DB11575,Grazoprevir,drugbank_id
+DB11581,Venetoclax,drugbank_id
+DB11586,Asunaprevir,drugbank_id
+DB11596,L-Folinic acid,drugbank_id
+DB11609,Normethadone,drugbank_id
+DB11610,Oxilofrine,drugbank_id
+DB11613,Velpatasvir,drugbank_id
+DB11614,Rupatadine,drugbank_id
+DB11619,Gestrinone,drugbank_id
+DB11630,Temoporfin,drugbank_id
+DB11633,Isavuconazole,drugbank_id
+DB11636,Nomegestrol,drugbank_id
+DB11641,"Aspidospermidine-3-carboxylic acid, 4-(acetyloxy)-6,7-didehydro-15-((2R,4R,6S,8S)-4-(1,1-difluoroethyl)-1,3,4,5,6,7,8,9-octahydro-8-(methoxycarbonyl)-2,6-methano-2H-azecino(4,3-b)indol-8-yl)-3-hydroxy-16-methoxy-1-methyl-, methyl ester, (2beta,3beta,4beta,5alpha,12R,19alpha)-",drugbank_id
+DB11660,Latanoprostene Bunod,drugbank_id
+DB11691,Naldemedine,drugbank_id
+DB11699,Tropisetron,drugbank_id
+DB11730,Ribociclib,drugbank_id
+DB11737,Icotinib,drugbank_id
+DB11793,Niraparib,drugbank_id
+DB11817,Baricitinib,drugbank_id
+DB11828,Neratinib,drugbank_id
+DB11915,Valbenazine,drugbank_id
+DB11921,Deflazacort,drugbank_id
+DB11943,Delafloxacin,drugbank_id
+DB11989,Benznidazole,drugbank_id
+DB11994,Diacerein,drugbank_id
+DB12001,Abemaciclib,drugbank_id
+DB12026,Voxilaprevir,drugbank_id
+DB12070,Letermovir,drugbank_id
+DB12161,Deutetrabenazine,drugbank_id
+DB12267,Brigatinib,drugbank_id
+DB12278,Propiverine,drugbank_id
+DB12332,Rucaparib,drugbank_id
+DB12364,Betrixaban,drugbank_id
+DB12483,Copanlisib,drugbank_id
+DB12532,Oxethazaine,drugbank_id
+DB12598,Nafamostat,drugbank_id
+DB12924,Ozenoxacin,drugbank_id
+DB13025,Tiapride,drugbank_id
+DB13139,(-)-Salbutamol,drugbank_id
+DB13142,(4-O-beta-D-Galactopyranosyl-D-gluconato-O1)(D-gluconato-O1)calcium,drugbank_id
+DB13145,(SP-4-3)-diammine[(hydroxy-kappaO)acetato(2-)-kappaO]platinum,drugbank_id
+DB13146,Fluciclovine (18F),drugbank_id
+DB13153,Levomenol,drugbank_id
+DB13158,Clobetasone,drugbank_id
+DB13167,Alclofenac,drugbank_id
+DB13179,Troleandomycin,drugbank_id
+DB13231,Calcium Lactate,drugbank_id
+DB13323,Trichloroethylene,drugbank_id
+DB13450,Cisatracurium,drugbank_id
+DB13595,Almasilate,drugbank_id
+DB13747,Triethanolamine,drugbank_id
+DB13783,Acemetacin,drugbank_id
+DB13872,Lormetazepam,drugbank_id
+DB13873,Fenofibric Acid,drugbank_id
+DB13874,Enasidenib,drugbank_id
+DB13878,Pibrentasvir,drugbank_id
+DB13879,Glecaprevir,drugbank_id
+DB13925,"Gallium hydrogen (2S,3R)-2-((((4R,7S,10S,13R,16S,19R)-10-(4-aminobutyl)-16-(4-hydroxybenzyl)-7-((1R)-1-hydroxyethyl)-13-(1H-indol-3-ylmethyl)-6,9,12,15,18-pentaoxo-19-(((2R)-3-phenyl-2-(2-(4,7,10-tris(carboxylatomethyl)-1,4,7,10-tetraazacyclododecan-1-yl)acetamido)propanoyl)amino)-1,2-dithia-5,8,11,14,17-pentaazacycloicosan-4-yl)carbonyl)amino)-3-hydroxybutanoate (1:1:1)",drugbank_id

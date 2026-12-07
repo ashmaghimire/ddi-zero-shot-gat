@@ -1,0 +1,13 @@
+,cold,random
+n_train,97876,133568
+n_valid,26814,19096
+n_test,66145,38171
+drugs_seen_in_training,1170,1668
+drugs_in_test_pairs,1609,1572
+of_those_never_seen_in_training,506,9
+test_pairs_both_drugs_seen,0,38162
+identical_pairs_train_test,0,88
+mirrored_pairs_train_test,0,119
+mirrored_pairs_same_label,0,0
+mirrored_pairs_train_valid,0,50
+repeated_pairs_in_source,406,406
